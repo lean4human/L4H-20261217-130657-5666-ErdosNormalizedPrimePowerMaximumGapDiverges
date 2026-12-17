@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-130657-5666-ErdosNormalizedPrimePowerMaximumGapDiverges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a6c4c16820c52870b764e044ea1d7ad5fb9b1c0f149aa0801739a9b4ddd754c1",
+      "source": {
+        "revision": "83075073bc2b08aec0366a95a6fbcd5583567de6",
+        "path": "README.md",
+        "sha256": "885c130fb607832b4f2d97426f04f8f4c625ed564e2fc5b3be012c69f5b2a0eb",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 117 (PDF p. 5), displayed equation (17), immediately below “I am sure that” and above “I could not prove (17) and (5)”.",
+        "prior_credit": "Paul Erdős posed equation (17). Kenta Kitamura’s formal proof establishes divergence with both cutoff endpoints included. Divergence with the paper’s strict prime-power cutoff follows by comparison with that inclusive maximum."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $\\omega(n)$ be the number of distinct prime divisors of $n$. For each such prime $p$, take the largest power of $p$ at most $n$. Let $f(n)$ be the sum of these powers.\n\n$$\nf(n)=\\sum_{\\substack{p\\mid n\\\\p\\ \\text{prime}}}p^{\\lfloor\\log_p n\\rfloor}.\n$$\n\nFor each natural number $x\\ge 2$, define the two maxima\n\n$$\nh(x)=\\max_{1\\le n\\le x}\\omega(n),\\qquad\nm(x)=\\max_{1\\le n<x}f(n).\n$$\n\nDoes the following hold as $x$ tends to infinity through the natural numbers, with subtraction and division in $\\mathbb{R}$?\n\n$$\n\\lim_{\\substack{x\\to\\infty\\\\x\\in\\mathbb{N}}}\\frac{x h(x)-m(x)}{x}=+\\infty.\n$$",
+          "title": "Divergence of the normalized gap between the prime-factor bound and the maximum prime-power sum (Erdős problem 878, equation 17)",
+          "value": "This states how far the largest prime-power sum below the cutoff falls short of the bound given by the cutoff times the largest count of distinct prime divisors. The gap eventually exceeds every fixed multiple of the cutoff."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，令 $\\omega(n)$ 为 $n$ 的不同素因子的个数。对每个这样的素因子 $p$，取不超过 $n$ 的最大 $p$ 的幂，再将这些幂相加，所得为 $f(n)$。\n\n$$\nf(n)=\\sum_{\\substack{p\\mid n\\\\p\\ \\text{为素数}}}p^{\\lfloor\\log_p n\\rfloor}.\n$$\n\n对每个自然数 $x\\ge 2$，定义两个最大值\n\n$$\nh(x)=\\max_{1\\le n\\le x}\\omega(n),\\qquad\nm(x)=\\max_{1\\le n<x}f(n).\n$$\n\n在 $\\mathbb{R}$ 中作减法和除法。当 $x$ 沿自然数趋向无穷大时，以下极限是否成立？\n\n$$\n\\lim_{\\substack{x\\to\\infty\\\\x\\in\\mathbb{N}}}\\frac{x h(x)-m(x)}{x}=+\\infty.\n$$",
+          "title": "素数幂和的前缀最大值与素因子计数给出的上界之间的归一化差发散（埃尔德什问题 878，式 17）",
+          "value": "本命题衡量截点以下的最大素数幂和与上界之间的距离。该上界是截点与不同素因子个数的最大值之积。截点充分大时，这个差会超过截点的任意固定倍数。"
+        }
+      }
+    }
+  }
 }
